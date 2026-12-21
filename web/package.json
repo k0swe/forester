@@ -65,7 +65,7 @@
     "@trivago/prettier-plugin-sort-imports": "6.1.2",
     "@types/google.maps": "3.67.1",
     "@types/lodash.isequal": "4.5.8",
-    "@types/node": "26.6.11",
+    "@types/node": "26.6.12",
     "@typescript-eslint/eslint-plugin": "8.75.0",
     "@typescript-eslint/parser": "8.75.0",
     "angular-eslint": "^22.8.0",
