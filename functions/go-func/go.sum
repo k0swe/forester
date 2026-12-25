@@ -121,6 +121,8 @@ github.com/k0swe/adif-json-protobuf/go v0.0.8 h1:mwNCIg3E1Zmihxinv6+C8PjUJbTDq0t
 github.com/k0swe/adif-json-protobuf/go v0.0.8/go.mod h1:HsZ/eOslVnO0QGyDeFbwyjmrXYeaRugYsLmUcet3SpA=
 github.com/k0swe/lotw-qsl v0.4.17 h1:2azr0Rfb4kB5k2iXSuj3ABufTbo3wbggZ5WFEPCLOLc=
 github.com/k0swe/lotw-qsl v0.4.17/go.mod h1:qktcLEHAjNywpqlzHtcxb7WNQxeOxJa/TaYELAxgsjs=
+github.com/k0swe/lotw-qsl v0.4.18 h1:IRsGikuLPcehIj8LHhxxZaHr79N4BNNwWVOVSmQPOsE=
+github.com/k0swe/lotw-qsl v0.4.18/go.mod h1:qktcLEHAjNywpqlzHtcxb7WNQxeOxJa/TaYELAxgsjs=
 github.com/k0swe/qrz-api v0.3.17 h1:NJNiEurgQ/CFPWiDIkBpH7cZZQxyZrGOD7NK0EJ2y0c=
 github.com/k0swe/qrz-api v0.3.17/go.mod h1:yrX2xz6iblV2HlWVhL9Fdv4Eq4+5VrDnwHhV+h6jV4s=
 github.com/k0swe/qrz-logbook v0.3.17 h1:CYIhvDUm44O3r8Onl3OO68pOzqddNLo5Xwk7m2lYhc0=
