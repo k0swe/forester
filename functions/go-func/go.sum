@@ -125,6 +125,8 @@ github.com/k0swe/lotw-qsl v0.4.18 h1:IRsGikuLPcehIj8LHhxxZaHr79N4BNNwWVOVSmQPOsE
 github.com/k0swe/lotw-qsl v0.4.18/go.mod h1:qktcLEHAjNywpqlzHtcxb7WNQxeOxJa/TaYELAxgsjs=
 github.com/k0swe/qrz-api v0.3.17 h1:NJNiEurgQ/CFPWiDIkBpH7cZZQxyZrGOD7NK0EJ2y0c=
 github.com/k0swe/qrz-api v0.3.17/go.mod h1:yrX2xz6iblV2HlWVhL9Fdv4Eq4+5VrDnwHhV+h6jV4s=
+github.com/k0swe/qrz-api v0.3.18 h1:ASrah8bUpWedMVV4xj4HIYAywIz7IpHZKrQoFoNmt7s=
+github.com/k0swe/qrz-api v0.3.18/go.mod h1:yrX2xz6iblV2HlWVhL9Fdv4Eq4+5VrDnwHhV+h6jV4s=
 github.com/k0swe/qrz-logbook v0.3.17 h1:CYIhvDUm44O3r8Onl3OO68pOzqddNLo5Xwk7m2lYhc0=
 github.com/k0swe/qrz-logbook v0.3.17/go.mod h1:J446TOmeKrddoiQi890a8qkMprgbwwlN+EXLtceHJiY=
 github.com/planetscale/vtprotobuf v0.6.1-0.20240319094008-0393e58bdf10 h1:GFCKgmp0tecUJ0sJuv4pzYCqS9+RGSn52M3FUwPs+uo=
