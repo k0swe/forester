@@ -36,6 +36,7 @@ import {
 import { MatFormField, MatHint, MatLabel } from '@angular/material/form-field';
 import { MatInput } from '@angular/material/input';
 import { MatOption, MatSelect } from '@angular/material/select';
+import { MatTooltip } from '@angular/material/tooltip';
 import { HamlibService } from 'ngx-kel-agent';
 import { Observable } from 'rxjs';
 import { map } from 'rxjs/operators';
@@ -52,6 +53,10 @@ import { StationDetailComponent } from '../station-detail/station-detail.compone
   selector: 'kel-qso-detail',
   templateUrl: './qso-detail.component.html',
   styleUrls: ['./qso-detail.component.scss'],
+  host: {
+    '(keydown.control.enter)': 'saveOnShortcut($event)',
+    '(keydown.meta.enter)': 'saveOnShortcut($event)',
+  },
   imports: [
     AsyncPipe,
     MatAutocomplete,
@@ -71,6 +76,7 @@ import { StationDetailComponent } from '../station-detail/station-detail.compone
     MatLabel,
     MatOption,
     MatSelect,
+    MatTooltip,
     ReactiveFormsModule,
     StationDetailComponent,
   ],
@@ -213,6 +219,22 @@ export class QsoDetailComponent implements OnInit {
       const band = Band.freqToBand(freqInput);
       bandField.setValue(band);
     });
+  }
+
+  saveOnShortcut(event: KeyboardEvent): void {
+    if (event.defaultPrevented || event.isComposing) {
+      return;
+    }
+
+    // Keep Enter from activating a different button that has focus.
+    event.preventDefault();
+    if (
+      !event.repeat &&
+      !this.startDelete &&
+      this.saveButton?.disabled === false
+    ) {
+      this.save();
+    }
   }
 
   save(): void {
